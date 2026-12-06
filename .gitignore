@@ -1,0 +1,11 @@
+node_modules/
+public/
+resources/
+.hugo_build.lock
+themes/
+.cms-state/
+.env
+.env.*
+!.env.example
+.DS_Store
+._*

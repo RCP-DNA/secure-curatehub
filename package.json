@@ -1,0 +1,10 @@
+{
+  "name": "security-notes-local-cms",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "cms": "node cms/server.mjs",
+    "test:cms": "node --test cms/test/*.test.mjs"
+  }
+}
